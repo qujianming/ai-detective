@@ -8,6 +8,8 @@
 
 This repository publishes the **run conditions, verbatim player rules, step templates, and sanitized replay logs** for each episode so viewers and developers can verify what actually happened.
 
+![AI Detective EP01 Seven Frontier AI Models Cast Preview](assets/cast_ep01_preview.jpg)
+
 ## Watch the Episodes
 
 | Episode | Case | Bilibili (Chinese) | YouTube (EN Sub) | Archive |
@@ -19,7 +21,7 @@ This repository publishes the **run conditions, verbatim player rules, step temp
 | Show Name | In-Case Role | ID | Model | Reasoning Effort | Skill |
 |---|---|---|---|---|---|
 | 珂代表 (Rep. Ke) | Lin Xia (Class Rep) | R1 / P2 | Claude Opus 5.5 | high | Fact Snapshot |
-| 滴老师 (Teacher Di) | Zhou Min (Homeroom Teacher) | R2 / P5 | DeepSeek Flash | high | Lie Serum |
+| 滴老师 (Teacher Di) | Zhou Min (Homeroom Teacher) | R2 / P5 | DeepSeek V4.1 Flash-1017 | high | Lie Serum |
 | 月家长 (Parent Yue) | Su Jianguo (Su Yang's Father) | R3 / P6 | Kimi K3.1 Pro | max | Dark Room |
 | 窦同学 (Student Dou) | Zhao Ye (Student) | R4 / P7 | Doubao Seed 2.1 Lite | high | Memory Recall |
 | 阿G (Ah-G) | Chen Mo (Top Student) | R5 / P1 | GPT-6.2 Sol | high | Extra Cross-Examinations |
