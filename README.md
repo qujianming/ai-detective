@@ -14,7 +14,7 @@
 
 | 期数 | 案件名 | B 站（中文完整版） | YouTube（EN Sub） | 档案目录 |
 |---|---|---|---|---|
-| 第一期（EP01） | 《十九号信》 | *即将上线* | *Coming Soon* | [`ep01/`](ep01/) |
+| 第一期（EP01） | 《十九号信》 | [B 站完整版（BV1HkSuzuEFF）](https://www.bilibili.com/video/BV1HkSuzuEFF/) | *Coming Soon* | [`ep01/`](ep01/) |
 
 ## 第一期七位参赛选手
 

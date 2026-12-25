@@ -14,7 +14,7 @@ This repository publishes the **run conditions, verbatim player rules, step temp
 
 | Episode | Case | Bilibili (Chinese) | YouTube (EN Sub) | Archive |
 |---|---|---|---|---|
-| EP01 | *Letter No. 19* (《十九号信》) | *Coming Soon* | *Coming Soon* | [`ep01/`](ep01/) |
+| EP01 | *Letter No. 19* (《十九号信》) | [Watch on Bilibili (BV1HkSuzuEFF)](https://www.bilibili.com/video/BV1HkSuzuEFF/) | *Coming Soon* | [`ep01/`](ep01/) |
 
 ## Episode 1 Cast & Models
 
